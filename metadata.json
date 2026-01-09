@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Analisis Enrolmen Murid",
+  "description": "Aplikasi untuk memproses data CSV enrolmen murid dan menjana laporan Excel mengikut format rasmi sekolah.",
+  "requestFramePermissions": []
+}
